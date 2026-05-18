@@ -1,0 +1,28 @@
+1. This is a group quiz (access to all site is allowed, except AI sites and GitHub)
+2. All group members must produce identical outputs.
+3. Follow the modal search interface layout shown in the video.
+4. Apply EXACT alignment; proper spacing, margins as closely as possible.
+5. Carefully observe how the interface navigation works and replicate it accurately.
+6. Collaborate only with your group members.
+    Violation: -5 points per occurrence
+8. Avoid unnecessary noise or distractions.
+    Violation: -5 points per occurrence
+9. Partial checking is allowed, provided that all group members have completed the required module or assigned task.
+10. Whether finished or unfinished, do not interact with other groups.
+
+Each group:
+
+1/4 yellow pad, then write the following:
+--------------------------------------------------
+1) group members
+2) scoring
+
+	a) interface		10 pts		___
+	b) category		10 pts		___
+	c) filter textbox	10 pts		___
+	d) printing		10 pts		___
+
+
+$("#btn-print").click(function(){
+   window.open("reports/sample.php","_blank");
+}

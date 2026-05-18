@@ -1,0 +1,132 @@
+<div class="container-xxl flex-grow-1 container-p-y">
+    <div class="row justify-content-center">
+        <div class="col-9">
+            <div class="card">
+            <div
+                class="card-header sticky-element bg-label-secondary d-flex justify-content-sm-between align-items-sm-center flex-column flex-sm-row">
+                <h5 class="card-title mb-sm-0 me-2">PATIENT REGISTRY</h5>
+                <input type="hidden" name="encodedby" id="encodedby" value="<?php echo $_SESSION["empid"];?>">
+                <input type="hidden" name="trans_type" id="trans_type" value="New">
+            </div>
+            <div class="card-body pt-12">
+                <div class="row">
+                    <div class="col-lg-12 mx-auto">
+                        <div class="row g-6">
+                            <div class="col-md-4">
+                                <label class="form-label" for="firstname">First name</label>
+                                <input type="text" id="firstname" class="form-control"/>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label" for="lastname">Last name</label>
+                                <input type="text" id="lastname" class="form-control"/>
+                            </div>
+                            <div class="col-md-1">
+                                <label class="form-label" for="mi">MI</label>
+                                <input type="text" id="mi" class="form-control"/>
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label" for="extension">Extension</label>
+                                <input type="text" id="extension" class="form-control"/>
+                            </div>
+                        </div>
+                        <br>
+                        <div class="row g-6">
+                            <div class="col-md-2">
+                                    <label class="form-label" for="birthdate">Date of Birth</label>
+                                    <input type="text" id="birthdate" class="form-control" />
+                                </div>
+                            <div class="col-md-1">
+                                <label class="form-label" for="age">Age</label>
+                                <input type="text" id="age" class="form-control"/>
+                            </div>
+                            <div class="col-md-2">
+                                    <label for="gender" class="form-label">Gender</label>
+                                    <select id="gender" class="select2 form-select" data-allow-clear="true">
+                                        <option></option>
+                                        <option value="Male">Male</option>
+                                        <option value="Female">Female</option>
+                                    </select>
+                            </div>
+                            <div class="col-md-3">
+                                    <label for="nationality" class="form-label">Nationality</label>
+                                    <select id="nationality" class="select2 form-select" data-allow-clear="true">
+                                        <option></option>
+                                        <option value="Filipino">Filipino</option>
+                                        <option value="American">American</option>
+                                        <option value="Canadian">Canadian</option>
+                                    </select>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="form-label" for="email">Email Address</label>
+                                <input type="text" id="email" class="form-control"/>
+                            </div>
+                        </div>
+                        <br>
+                        <div class="row g-6">
+                            <div class="col-md-4">
+                                <label class="form-label" for="mobile">Mobile Number</label>
+                                <input type="text" id="mobile" class="form-control"/>
+                            </div>
+                            <div class="col-md-8">
+                                <label class="form-label" for="alternate">Alternate Contact</label>
+                                <input type="text" id="alternate" class="form-control"/>
+                            </div>            
+                        </div>
+                        <br>
+                        <div class="col-12">
+                            <label class="form-label" for="address">Address</label>
+                            <textarea
+                            name="address"
+                            class="form-control"
+                            id="address"
+                            rows="2"></textarea>
+                        </div>
+                        <input type="hidden" id="patientid">
+                        
+
+                        <div class="demo-inline-spacing">
+                                <button type="button" class="btn btn-outline-primary" id="btn-new">
+                                    <span class="icon-xs icon-base ti tabler-file me-2"></span>New
+                                </button>
+                                <button type="button" class="btn btn-outline-success" id="btn-save">
+                                    <span class="icon-xs icon-base ti tabler-star me-2"></span>Save
+                                </button>
+                                <button type="button" class="btn btn-outline-info" id="btn-search" data-bs-toggle="modal" data-bs-target="#modal-search-patient">
+                                    <span class="icon-xs icon-base ti tabler-search me-2"></span>Search
+                                </button>
+                        </div>
+
+                        <div class="modal fade" id="modal-search-patient" tabindex="-1" aria-hidden="true">
+                                <div class="modal-dialog modal-xl modal-dialog-centered" role="document">
+                                    <div class="modal-content">
+                                        <div class="modal-header">
+                                            <h5 class="modal-title" id="modalCenterTitle">PATIENT LIST</h5>
+                                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                        </div>
+
+                                        <div class="modal-body">
+                                            <table class="table table-bordered table-hover patientListTable">
+                                                <thead>
+                                                    <tr>
+                                                        <th>Patient ID</th>
+                                                        <th>Lastname</th>
+                                                        <th>Firstname</th>
+                                                        <th>MI</th>
+                                                        <th>Address</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody class="table-border-bottom-0">
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
