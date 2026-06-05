@@ -49,6 +49,10 @@
     </li>
 
     <li class="menu-item">
+        <a href="diagnostic" class="menu-link">
+        <i class="menu-icon icon-base ti tabler-mri"></i>
+        <div data-i18n="Diagnostic">Diagnostic</div>
+        </a>
         <a href="staffclinic" class="menu-link">
         <i class="menu-icon icon-base ti tabler-nurse"></i>
         <div data-i18n="Clinic Staff">Clinic Staff</div>

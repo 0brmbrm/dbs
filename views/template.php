@@ -96,7 +96,8 @@
                     'logout',
                     'patientregistry',
                     'laboratory',
-                    'resetloginaccount'
+                    'resetloginaccount',
+                    'diagnostic'
                 ];
 
                 if (in_array($route, $allowedRoutes)) {
@@ -181,7 +182,8 @@
         ],
         "patientregistry" => ["patientregistry.js"],
         "laboratory" => ["laboratory.js"],
-        "resetloginaccount" => ["resetloginaccount.js"]
+        "resetloginaccount" => ["resetloginaccount.js"],
+        "diagnostic" => ["diagnostic.js"]
       ];
 
       if (array_key_exists($route, $routeScripts)) {
